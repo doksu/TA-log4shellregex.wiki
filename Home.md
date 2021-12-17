@@ -79,3 +79,7 @@ Here's a trivial example:
     | where isnotnull(log4shellregex)
 
 Examine the 'log4shellregex' field in the results. Note: using a field more specific than _raw is going to yield better results.
+
+For more thorough detection use:
+
+    ... | log4shell test=thorough <fieldname>
