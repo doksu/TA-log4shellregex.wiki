@@ -82,4 +82,4 @@ Examine the 'log4shellregex' field in the results. Note: using a field more spec
 
 For more thorough detection use:
 
-    ... | log4shell test=thorough <fieldname>
+    ... | log4shellregex test=thorough <fieldname>
